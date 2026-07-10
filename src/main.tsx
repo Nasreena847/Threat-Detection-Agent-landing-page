@@ -36,12 +36,12 @@ const links = {
 
 const features = [
   { title: "Real-time Website Analysis", icon: Radar, text: "Reads active-tab URL, page metadata, redirects, and certificate context when a user requests a TrustTab scan." },
-  { title: "AI-Powered Threat Detection", icon: BrainCircuit, text: "Combines deterministic checks with an AI reasoning layer for phishing, impersonation, and suspicious intent signals." },
+  { title: "Explainable Threat Detection", icon: BrainCircuit, text: "Combines deterministic security checks — HTTPS, domain signals, script and form behavior — into a transparent, evidence-backed verdict." },
   { title: "Explainable Security Reports", icon: Eye, text: "Shows the evidence behind each verdict so users can understand why a site was marked safe, suspicious, or risky." },
   { title: "Website Risk Scoring", icon: ShieldAlert, text: "Normalizes security indicators into a clear risk score with severity labels and recommended next actions." },
   { title: "Chrome Extension (TrustTab)", icon: Chrome, text: "Uses a Manifest V3 extension popup to submit scans and display results without leaving the browser." },
   { title: "CROO Agent Integration", icon: Network, text: "Publishes threat analysis as a CROO-compatible agent capability for discovery and invocation." },
-  { title: "Reusable AI Service", icon: Boxes, text: "Lets other agents request web-risk analysis instead of rebuilding the same security pipeline." },
+  { title: "Reusable Service", icon: Boxes, text: "Lets other agents request web-risk analysis instead of rebuilding the same security pipeline." },
   { title: "FastAPI Backend", icon: ServerCog, text: "Handles scan requests, signal extraction, scoring, report generation, and provider responses through a Python API." },
 ];
 
@@ -59,10 +59,10 @@ const architecture = [
   { label: "Threat Analysis Pipeline", detail: "Signals, scoring, explanations", icon: ScanSearch },
   { label: "CROO Provider", detail: "Agent service wrapper", icon: DatabaseZap },
   { label: "CROO Network", detail: "Discovery and invocation layer", icon: Network },
-  { label: "Other AI Agents", detail: "Reusable security intelligence", icon: Sparkles },
+  { label: "Other Agents", detail: "Reusable security intelligence", icon: Sparkles },
 ];
 
-const crooItems = ["CROO SDK", "AgentClient", "EventStream", "Agent Discovery", "AI Service Invocation"];
+const crooItems = ["CROO SDK", "AgentClient", "EventStream", "Agent Discovery", "Service Invocation"];
 const stack = ["React", "TypeScript", "Tailwind CSS", "FastAPI", "Python", "Chrome Extension Manifest V3", "CROO SDK"];
 const screenshots = [
   {
@@ -154,16 +154,16 @@ function Hero() {
         <motion.div variants={fadeUp} initial="hidden" animate="visible" transition={{ duration: 0.65 }}>
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-croo/30 bg-croo/10 px-4 py-2 text-sm font-medium text-croo shadow-glow-sm">
             <Activity className="h-4 w-4" />
-            AI + Cybersecurity + CROO Network
+            Rule-Based Security + CROO Network
           </div>
           <h1 className="max-w-4xl text-5xl font-semibold leading-[1.04] text-white sm:text-6xl lg:text-7xl">
             Threat Detection Agent
           </h1>
           <p className="mt-5 text-xl font-medium text-croo sm:text-2xl">
-            AI-Powered Browser Security Agent built with CROO
+            Rule-Based Browser Security Agent built with CROO
           </p>
           <p className="mt-6 max-w-2xl text-base leading-8 text-zinc-300 sm:text-lg">
-            Threat Detection Agent analyzes websites in real time to detect phishing attempts and suspicious online activity. It provides explainable security reports through a Chrome extension (TrustTab) and exposes its capabilities as a reusable AI service on the CROO Network.
+            Threat Detection Agent analyzes websites in real time to detect phishing attempts and suspicious online activity. It provides explainable security reports through a Chrome extension (TrustTab) and exposes its capabilities as a reusable service on the CROO Network.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a className="button-primary" href={links.github}>
@@ -230,7 +230,7 @@ function Features() {
   return (
     <section id="features" className="section-shell">
       <SectionHeading eyebrow="Capabilities" title="Built for real browser security">
-        Threat Detection Agent combines browser context, AI analysis, explainable reports, and CROO-based service reuse.
+        Threat Detection Agent combines browser context, rule-based analysis, explainable reports, and CROO-based service reuse.
       </SectionHeading>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {features.map((feature, index) => {
@@ -329,7 +329,7 @@ function CrooIntegration() {
     <section id="croo" className="section-shell">
       <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr]">
         <SectionHeading eyebrow="CROO Integration" title="Registered as a CROO Agent">
-          Threat Detection Agent uses CROO primitives to make phishing and suspicious activity detection discoverable, invokable, and useful to other AI agents.
+          Threat Detection Agent uses CROO primitives to make phishing and suspicious activity detection discoverable, invokable, and useful to other agents.
         </SectionHeading>
         <GlassCard className="p-6">
           <div className="grid gap-3 sm:grid-cols-2">
@@ -438,7 +438,7 @@ function Footer() {
   return (
     <footer className="border-t border-white/10 px-5 py-10 sm:px-8">
       <div className="mx-auto flex max-w-7xl flex-col gap-6 text-sm text-zinc-400 md:flex-row md:items-center md:justify-between">
-        <p>Threat Detection Agent. AI browser security built with CROO.</p>
+        <p>Threat Detection Agent. Explainable browser security built with CROO.</p>
         <div className="flex flex-wrap gap-4">
           <a href={links.github}>GitHub</a>
           <a href={links.dorahacks}>DoraHacks</a>
